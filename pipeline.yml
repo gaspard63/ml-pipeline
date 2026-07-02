@@ -1,0 +1,44 @@
+# pipeline.yml
+# ------------
+# Décrit, de façon déclarative, les étapes de la pipeline CI/CD.
+# Ce fichier ne contient aucune logique : il est simplement lu par
+# run_pipeline.py, qui joue le rôle du "moteur CI/CD" (comme le ferait
+# GitHub Actions, GitLab CI ou Jenkins).
+
+name: ml-pipeline-iris
+
+# Le trigger représente l'événement qui déclenche la pipeline.
+# Dans un vrai outil CI/CD (GitHub Actions...), ce serait un "push" sur
+# une branche, une pull request, ou un déclenchement planifié (cron).
+# Ici, la pipeline est déclenchée manuellement à l'exécution du script.
+trigger: manual
+
+threshold: 0.90   # seuil d'acceptation du modèle (Partie 6)
+
+steps:
+  - name: INSTALL
+    description: "Installation des dépendances du projet"
+    command: "pip install -r requirements.txt"
+
+  - name: TEST
+    description: "Tests automatiques avant entraînement (sanity checks)"
+    script: "test_pipeline.py"
+
+  - name: TRAIN
+    description: "Entraînement du modèle sur le dataset Iris"
+    script: "train.py"
+
+  - name: EVALUATE
+    description: "Évaluation des performances du modèle"
+    script: "evaluate.py"
+
+  - name: VALIDATE
+    description: "Validation du score par rapport au seuil défini"
+    condition: "score >= threshold"
+
+  - name: DEPLOY
+    description: "Déploiement du modèle validé vers le dossier production/"
+    condition: "validate == success"
+
+  - name: NOTIFY
+    description: "Notification (simulée) du résultat final de la pipeline"

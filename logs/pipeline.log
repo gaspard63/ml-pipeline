@@ -1,0 +1,28 @@
+[2026-07-02 07:28:28] [PIPELINE] Démarrage — trigger=manual — étapes=['INSTALL', 'TEST', 'TRAIN', 'EVALUATE', 'VALIDATE', 'DEPLOY', 'NOTIFY']
+[2026-07-02 07:28:29] [INSTALL] OK
+[2026-07-02 07:28:29] [TEST] OK
+[2026-07-02 07:28:29] [TRAIN] OK
+[2026-07-02 07:28:29] [EVALUATE] Accuracy = 1.00
+[2026-07-02 07:28:29] [VALIDATE] OK (accuracy 1.00 >= seuil 0.9)
+[2026-07-02 07:28:29] [DEPLOY] Modèle copié dans production/
+[2026-07-02 07:28:29] [PIPELINE] SUCCESS
+[2026-07-02 07:28:29] [NOTIFY] ✅ Pipeline réussie — modèle déployé (accuracy=1.00)
+[2026-07-02 09:41:47] [PIPELINE] D�marrage � trigger=manual � �tapes=['INSTALL', 'TEST', 'TRAIN', 'EVALUATE', 'VALIDATE', 'DEPLOY', 'NOTIFY']
+[2026-07-02 09:41:49] [INSTALL] OK
+[2026-07-02 09:41:49] [TEST] OK
+[2026-07-02 09:41:49] [TRAIN] OK
+[2026-07-02 09:41:49] [EVALUATE] Accuracy = 1.00
+[2026-07-02 09:41:49] [VALIDATE] OK (accuracy 1.00 >= seuil 0.9)
+[2026-07-02 09:41:49] [DEPLOY] Mod�le copi� dans production/
+[2026-07-02 09:41:49] [PIPELINE] SUCCESS
+[2026-07-02 09:41:49] [ERROR] 'charmap' codec can't encode character '\u2705' in position 31: character maps to <undefined>
+[2026-07-02 09:41:49] [PIPELINE] FAILURE
+[2026-07-02 09:45:11] [PIPELINE] Démarrage — trigger=manual — étapes=['INSTALL', 'TEST', 'TRAIN', 'EVALUATE', 'VALIDATE', 'DEPLOY', 'NOTIFY']
+[2026-07-02 09:45:12] [INSTALL] OK
+[2026-07-02 09:45:12] [TEST] OK
+[2026-07-02 09:45:12] [TRAIN] OK
+[2026-07-02 09:45:12] [EVALUATE] Accuracy = 1.00
+[2026-07-02 09:45:12] [VALIDATE] OK (accuracy 1.00 >= seuil 0.9)
+[2026-07-02 09:45:12] [DEPLOY] Modèle copié dans production/
+[2026-07-02 09:45:12] [PIPELINE] SUCCESS
+[2026-07-02 09:45:12] [NOTIFY] ✅ Pipeline réussie — modèle déployé (accuracy=1.00)
