@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+model.joblib
+test_data.joblib
+logs/
+reports/*
+production/*
+!reports/.gitkeep
+!production/.gitkeep

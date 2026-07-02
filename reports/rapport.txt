@@ -1,2 +1,0 @@
-Rapport d'évaluation - 2026-07-02 09:45:12
-Accuracy = 1.00
